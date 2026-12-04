@@ -1,0 +1,35 @@
+import {
+  Boxes,
+  CalendarDays,
+  Dumbbell,
+  FolderOpen,
+  Landmark,
+  LayoutDashboard,
+  Megaphone,
+  MessageSquare,
+  Settings,
+  ShoppingCart,
+  BarChart3,
+  CreditCard,
+  Plug,
+  Users,
+  type LucideIcon,
+} from 'lucide-react'
+import type { IconeModulo } from '@/dados'
+
+export const iconesModulo: Record<IconeModulo, LucideIcon> = {
+  painel: LayoutDashboard,
+  cadastros: FolderOpen,
+  reservas: CalendarDays,
+  vendas: ShoppingCart,
+  financeiro: Landmark,
+  marketing: Megaphone,
+  relatorios: BarChart3,
+  mensagens: MessageSquare,
+  treinos: Dumbbell,
+  estoque: Boxes,
+  configuracoes: Settings,
+  vender: CreditCard,
+  clientes: Users,
+  integracoes: Plug,
+}

@@ -1,0 +1,539 @@
+{
+  "geradoEm": "2026-11-19T23:24:22.466Z",
+  "origem": "https://mfbike.com.br",
+  "inicio": "https://mfbike.com.br/",
+  "modo": "referencia",
+  "precisaLogin": false,
+  "limites": {
+    "maxPaginas": 60,
+    "profundidade": 3,
+    "intervaloMs": 800,
+    "maxExemplos": 2,
+    "robotsRespeitado": true
+  },
+  "deteccao": {
+    "framework": [],
+    "css": [
+      "tailwind (155 classes utilitárias)"
+    ],
+    "ui": [],
+    "icones": [],
+    "outros": [
+      "generator: Webflow",
+      "jquery",
+      "HTML servido pelo servidor (nenhuma SPA detectada)",
+      "gsap"
+    ],
+    "idioma": null,
+    "roteamento": "history",
+    "tailwind": null,
+    "dados": [
+      "angulare.mfbike.com.br",
+      "mfbike.com.br",
+      "static.angulare.app",
+      "bot.angulare.net"
+    ],
+    "sourceMapsPublicos": "não"
+  },
+  "sonda404": {
+    "status": 404,
+    "titulo": "Not Found"
+  },
+  "robots": {
+    "presente": true,
+    "regras": 1,
+    "crawlDelay": null
+  },
+  "sitemap": {
+    "urls": 0
+  },
+  "rotas": [
+    {
+      "slug": "inicio",
+      "caminho": "/",
+      "template": "/",
+      "titulo": "MF Bike | Seu espaço ideal para saúde, movimento e bem-estar",
+      "h1": "Na MF Bike, acreditamos que pedalar vai muito além de um exercício físico. É um momento para desacelerar a mente, desafiar os próprios limites e se reconectar consigo mesmo.\n\nNosso propósito é criar experiências que despertem energia, fortaleçam a confiança e façam cada pessoa se sentir parte de uma comunidade que incentiva, acolhe e evolui junto.\n\nPorque aqui, cada aula é mais do que um treino. É um encontro com a sua melhor versão.",
+      "status": 200,
+      "profundidade": 0,
+      "origem": "inicio",
+      "de": null,
+      "redirecionouPara": null,
+      "ms": 2535,
+      "grupoLayout": 1
+    },
+    {
+      "slug": "planos",
+      "caminho": "/planos.html",
+      "template": "/planos.html",
+      "titulo": "Planos e Preços | MF Bike",
+      "h1": "PLANOS",
+      "status": 200,
+      "profundidade": 1,
+      "origem": "link",
+      "de": "/",
+      "redirecionouPara": "/planos",
+      "ms": 1874,
+      "grupoLayout": 2
+    },
+    {
+      "slug": "agenda",
+      "caminho": "/agenda.html",
+      "template": "/agenda.html",
+      "titulo": "Agenda de Aulas | MF Bike",
+      "h1": null,
+      "status": 200,
+      "profundidade": 1,
+      "origem": "link",
+      "de": "/",
+      "redirecionouPara": "/agenda?ag-tab=1&ag-group=activity_instructor&ag-day=2026-11-19&ag-view=list",
+      "ms": 2129,
+      "grupoLayout": 3
+    },
+    {
+      "slug": "my-account",
+      "caminho": "/my-account.html",
+      "template": "/my-account.html",
+      "titulo": "Minha Conta | MF Bike",
+      "h1": null,
+      "status": 200,
+      "profundidade": 1,
+      "origem": "link",
+      "de": "/",
+      "redirecionouPara": "/my-account",
+      "ms": 2126,
+      "grupoLayout": 4
+    },
+    {
+      "slug": "trabalhe-conosco",
+      "caminho": "/trabalhe-conosco.html",
+      "template": "/trabalhe-conosco.html",
+      "titulo": "Trabalhe Conosco | Faça parte da Equipe MF Bike",
+      "h1": "Construa o futuro com a gente",
+      "status": 200,
+      "profundidade": 1,
+      "origem": "link",
+      "de": "/",
+      "redirecionouPara": "/trabalhe-conosco",
+      "ms": 2509,
+      "grupoLayout": 4
+    },
+    {
+      "slug": "agenda__q-a8615f3a",
+      "caminho": "/agenda?ag-tab=2",
+      "template": "/agenda?ag-tab",
+      "titulo": "Agenda de Aulas | MF Bike",
+      "h1": null,
+      "status": 200,
+      "profundidade": 1,
+      "origem": "link",
+      "de": "/",
+      "redirecionouPara": "/agenda?ag-tab=2&ag-group=activity_instructor&ag-day=2026-11-19&ag-view=list",
+      "ms": 2435,
+      "grupoLayout": 5
+    },
+    {
+      "slug": "docs__politica-uso-aceitavel",
+      "caminho": "/docs/politica-uso-aceitavel.html",
+      "template": "/docs/:param",
+      "titulo": "Política de Uso Aceitável | MF Bike",
+      "h1": null,
+      "status": 200,
+      "profundidade": 1,
+      "origem": "link",
+      "de": "/",
+      "redirecionouPara": "/docs/politica-uso-aceitavel",
+      "ms": 2863,
+      "grupoLayout": 4
+    },
+    {
+      "slug": "docs__politica-de-cookies",
+      "caminho": "/docs/politica-de-cookies.html",
+      "template": "/docs/:param",
+      "titulo": "Política de Cookies | MF Bike",
+      "h1": null,
+      "status": 200,
+      "profundidade": 1,
+      "origem": "link",
+      "de": "/",
+      "redirecionouPara": "/docs/politica-de-cookies",
+      "ms": 2446,
+      "grupoLayout": 4
+    },
+    {
+      "slug": "docs__politica-de-privacidade",
+      "caminho": "/docs/politica-de-privacidade.html",
+      "template": "/docs/:param",
+      "titulo": "Política de Privacidade | MF Bike",
+      "h1": null,
+      "status": 200,
+      "profundidade": 1,
+      "origem": "link",
+      "de": "/",
+      "redirecionouPara": "/docs/politica-de-privacidade",
+      "ms": 2736,
+      "grupoLayout": 4
+    },
+    {
+      "slug": "docs__politica-de-devolucao",
+      "caminho": "/docs/politica-de-devolucao.html",
+      "template": "/docs/:param",
+      "titulo": "Política de Devolução | MF Bike",
+      "h1": null,
+      "status": 200,
+      "profundidade": 1,
+      "origem": "link",
+      "de": "/",
+      "redirecionouPara": "/docs/politica-de-devolucao",
+      "ms": 2756,
+      "grupoLayout": 4
+    },
+    {
+      "slug": "docs__termos-e-condicoes",
+      "caminho": "/docs/termos-e-condicoes.html",
+      "template": "/docs/:param",
+      "titulo": "Termos e Condições de Uso | MF Bike",
+      "h1": null,
+      "status": 200,
+      "profundidade": 1,
+      "origem": "link",
+      "de": "/",
+      "redirecionouPara": "/docs/termos-e-condicoes",
+      "ms": 2552,
+      "grupoLayout": 4
+    }
+  ],
+  "gruposDeLayout": [
+    {
+      "representante": "/",
+      "membros": [
+        "/"
+      ],
+      "grupo": 1
+    },
+    {
+      "representante": "/planos.html",
+      "membros": [
+        "/planos.html"
+      ],
+      "grupo": 2
+    },
+    {
+      "representante": "/agenda.html",
+      "membros": [
+        "/agenda.html"
+      ],
+      "grupo": 3
+    },
+    {
+      "representante": "/my-account.html",
+      "membros": [
+        "/my-account.html",
+        "/trabalhe-conosco.html",
+        "/docs/politica-uso-aceitavel.html",
+        "/docs/politica-de-cookies.html",
+        "/docs/politica-de-privacidade.html",
+        "/docs/politica-de-devolucao.html",
+        "/docs/termos-e-condicoes.html"
+      ],
+      "grupo": 4
+    },
+    {
+      "representante": "/agenda?ag-tab=2",
+      "membros": [
+        "/agenda?ag-tab=2"
+      ],
+      "grupo": 5
+    }
+  ],
+  "gruposProvaveis": [
+    {
+      "template": "/docs/:param",
+      "exemplosCapturados": [
+        "/docs/politica-uso-aceitavel.html",
+        "/docs/politica-de-cookies.html",
+        "/docs/politica-de-privacidade.html",
+        "/docs/politica-de-devolucao.html",
+        "/docs/termos-e-condicoes.html"
+      ],
+      "irmaosNaoVisitados": 39
+    }
+  ],
+  "naoVisitadasPorMotivo": {
+    "conteudo-identico": 8,
+    "template-repetido": 39
+  },
+  "bloqueadas": [
+    "POST https://mfbike.com.br/cdn-cgi/rum",
+    "POST https://mfbike.com.br/cdn-cgi/rum",
+    "POST https://mfbike.com.br/cdn-cgi/rum",
+    "POST https://mfbike.com.br/cdn-cgi/rum",
+    "POST https://angulare.mfbike.com.br/api/v1/checkouts/checkouts/current/set-pos/",
+    "POST https://mfbike.com.br/cdn-cgi/rum",
+    "POST https://mfbike.com.br/cdn-cgi/rum",
+    "POST https://bot.angulare.net/api/v1/typebots/candidatura-dark/startChat",
+    "POST https://mfbike.com.br/cdn-cgi/rum",
+    "POST https://mfbike.com.br/cdn-cgi/rum",
+    "POST https://mfbike.com.br/cdn-cgi/rum",
+    "POST https://mfbike.com.br/cdn-cgi/rum",
+    "POST https://mfbike.com.br/cdn-cgi/rum",
+    "POST https://mfbike.com.br/cdn-cgi/rum",
+    "POST https://mfbike.com.br/cdn-cgi/rum",
+    "POST https://angulare.mfbike.com.br/api/v1/checkouts/checkouts/current/set-pos/",
+    "POST https://mfbike.com.br/cdn-cgi/rum",
+    "POST https://mfbike.com.br/cdn-cgi/rum",
+    "POST https://bot.angulare.net/api/v1/typebots/candidatura-dark/startChat",
+    "POST https://mfbike.com.br/cdn-cgi/rum",
+    "POST https://mfbike.com.br/cdn-cgi/rum",
+    "POST https://mfbike.com.br/cdn-cgi/rum",
+    "POST https://mfbike.com.br/cdn-cgi/rum",
+    "POST https://mfbike.com.br/cdn-cgi/rum"
+  ],
+  "antibot": null,
+  "naoVisitadas": [
+    {
+      "caminho": "/index.html",
+      "motivo": "conteudo-identico:/",
+      "de": "/"
+    },
+    {
+      "caminho": "/docs/politica-de-privacidade",
+      "motivo": "template-repetido:/docs/:param",
+      "de": "/docs/politica-de-privacidade"
+    },
+    {
+      "caminho": "/docs/politica-de-privacidade",
+      "motivo": "template-repetido:/docs/:param",
+      "de": "/docs/politica-de-privacidade"
+    },
+    {
+      "caminho": "/docs/politica-de-privacidade",
+      "motivo": "template-repetido:/docs/:param",
+      "de": "/docs/politica-de-privacidade"
+    },
+    {
+      "caminho": "/docs/politica-de-privacidade",
+      "motivo": "template-repetido:/docs/:param",
+      "de": "/docs/politica-de-privacidade"
+    },
+    {
+      "caminho": "/docs/politica-de-privacidade",
+      "motivo": "template-repetido:/docs/:param",
+      "de": "/docs/politica-de-privacidade"
+    },
+    {
+      "caminho": "/docs/politica-de-privacidade",
+      "motivo": "template-repetido:/docs/:param",
+      "de": "/docs/politica-de-privacidade"
+    },
+    {
+      "caminho": "/docs/politica-de-privacidade",
+      "motivo": "template-repetido:/docs/:param",
+      "de": "/docs/politica-de-privacidade"
+    },
+    {
+      "caminho": "/docs/politica-de-privacidade",
+      "motivo": "template-repetido:/docs/:param",
+      "de": "/docs/politica-de-privacidade"
+    },
+    {
+      "caminho": "/docs/politica-de-privacidade",
+      "motivo": "template-repetido:/docs/:param",
+      "de": "/docs/politica-de-privacidade"
+    },
+    {
+      "caminho": "/docs/politica-de-privacidade",
+      "motivo": "template-repetido:/docs/:param",
+      "de": "/docs/politica-de-privacidade"
+    },
+    {
+      "caminho": "/docs/politica-de-privacidade",
+      "motivo": "template-repetido:/docs/:param",
+      "de": "/docs/politica-de-privacidade"
+    },
+    {
+      "caminho": "/docs/politica-de-privacidade",
+      "motivo": "template-repetido:/docs/:param",
+      "de": "/docs/politica-de-privacidade"
+    },
+    {
+      "caminho": "/docs/politica-de-privacidade",
+      "motivo": "template-repetido:/docs/:param",
+      "de": "/docs/politica-de-privacidade"
+    },
+    {
+      "caminho": "/docs/politica-de-devolucao",
+      "motivo": "template-repetido:/docs/:param",
+      "de": "/docs/politica-de-devolucao"
+    },
+    {
+      "caminho": "/docs/politica-de-devolucao",
+      "motivo": "template-repetido:/docs/:param",
+      "de": "/docs/politica-de-devolucao"
+    },
+    {
+      "caminho": "/docs/politica-de-devolucao",
+      "motivo": "template-repetido:/docs/:param",
+      "de": "/docs/politica-de-devolucao"
+    },
+    {
+      "caminho": "/docs/politica-de-devolucao",
+      "motivo": "template-repetido:/docs/:param",
+      "de": "/docs/politica-de-devolucao"
+    },
+    {
+      "caminho": "/docs/politica-de-devolucao",
+      "motivo": "template-repetido:/docs/:param",
+      "de": "/docs/politica-de-devolucao"
+    },
+    {
+      "caminho": "/docs/politica-de-devolucao",
+      "motivo": "template-repetido:/docs/:param",
+      "de": "/docs/politica-de-devolucao"
+    },
+    {
+      "caminho": "/docs/politica-de-devolucao",
+      "motivo": "template-repetido:/docs/:param",
+      "de": "/docs/politica-de-devolucao"
+    },
+    {
+      "caminho": "/docs/politica-de-devolucao",
+      "motivo": "template-repetido:/docs/:param",
+      "de": "/docs/politica-de-devolucao"
+    },
+    {
+      "caminho": "/docs/politica-de-devolucao",
+      "motivo": "template-repetido:/docs/:param",
+      "de": "/docs/politica-de-devolucao"
+    },
+    {
+      "caminho": "/docs/politica-de-devolucao",
+      "motivo": "template-repetido:/docs/:param",
+      "de": "/docs/politica-de-devolucao"
+    },
+    {
+      "caminho": "/docs/politica-de-devolucao",
+      "motivo": "template-repetido:/docs/:param",
+      "de": "/docs/politica-de-devolucao"
+    },
+    {
+      "caminho": "/docs/politica-de-devolucao",
+      "motivo": "template-repetido:/docs/:param",
+      "de": "/docs/politica-de-devolucao"
+    },
+    {
+      "caminho": "/docs/politica-de-devolucao",
+      "motivo": "template-repetido:/docs/:param",
+      "de": "/docs/politica-de-devolucao"
+    },
+    {
+      "caminho": "/planos",
+      "motivo": "conteudo-identico:/planos.html",
+      "de": "/planos.html"
+    },
+    {
+      "caminho": "/agenda?ag-day=2026-11-19&ag-group=activity_instructor&ag-tab=1&ag-view=list",
+      "motivo": "conteudo-identico:/agenda.html",
+      "de": "/agenda.html"
+    },
+    {
+      "caminho": "/my-account",
+      "motivo": "conteudo-identico:/my-account.html",
+      "de": "/my-account.html"
+    },
+    {
+      "caminho": "/trabalhe-conosco",
+      "motivo": "conteudo-identico:/trabalhe-conosco.html",
+      "de": "/trabalhe-conosco.html"
+    },
+    {
+      "caminho": "/agenda?ag-day=2026-11-19&ag-group=activity_instructor&ag-tab=2&ag-view=list",
+      "motivo": "conteudo-identico:/agenda?ag-tab=2",
+      "de": "/agenda?ag-tab=2"
+    },
+    {
+      "caminho": "/docs/termos-e-condicoes",
+      "motivo": "template-repetido:/docs/:param",
+      "de": "/docs/termos-e-condicoes"
+    },
+    {
+      "caminho": "/docs/termos-e-condicoes",
+      "motivo": "template-repetido:/docs/:param",
+      "de": "/docs/termos-e-condicoes"
+    },
+    {
+      "caminho": "/docs/termos-e-condicoes",
+      "motivo": "template-repetido:/docs/:param",
+      "de": "/docs/termos-e-condicoes"
+    },
+    {
+      "caminho": "/docs/termos-e-condicoes",
+      "motivo": "template-repetido:/docs/:param",
+      "de": "/docs/termos-e-condicoes"
+    },
+    {
+      "caminho": "/docs/termos-e-condicoes",
+      "motivo": "template-repetido:/docs/:param",
+      "de": "/docs/termos-e-condicoes"
+    },
+    {
+      "caminho": "/docs/termos-e-condicoes",
+      "motivo": "template-repetido:/docs/:param",
+      "de": "/docs/termos-e-condicoes"
+    },
+    {
+      "caminho": "/docs/termos-e-condicoes",
+      "motivo": "template-repetido:/docs/:param",
+      "de": "/docs/termos-e-condicoes"
+    },
+    {
+      "caminho": "/docs/termos-e-condicoes",
+      "motivo": "template-repetido:/docs/:param",
+      "de": "/docs/termos-e-condicoes"
+    },
+    {
+      "caminho": "/docs/termos-e-condicoes",
+      "motivo": "template-repetido:/docs/:param",
+      "de": "/docs/termos-e-condicoes"
+    },
+    {
+      "caminho": "/docs/termos-e-condicoes",
+      "motivo": "template-repetido:/docs/:param",
+      "de": "/docs/termos-e-condicoes"
+    },
+    {
+      "caminho": "/docs/termos-e-condicoes",
+      "motivo": "template-repetido:/docs/:param",
+      "de": "/docs/termos-e-condicoes"
+    },
+    {
+      "caminho": "/docs/termos-e-condicoes",
+      "motivo": "template-repetido:/docs/:param",
+      "de": "/docs/termos-e-condicoes"
+    },
+    {
+      "caminho": "/docs/termos-e-condicoes",
+      "motivo": "template-repetido:/docs/:param",
+      "de": "/docs/termos-e-condicoes"
+    },
+    {
+      "caminho": "/docs/politica-uso-aceitavel",
+      "motivo": "conteudo-identico:/docs/politica-uso-aceitavel.html",
+      "de": "/docs/politica-uso-aceitavel.html"
+    },
+    {
+      "caminho": "/docs/politica-de-cookies",
+      "motivo": "conteudo-identico:/docs/politica-de-cookies.html",
+      "de": "/docs/politica-de-cookies.html"
+    }
+  ],
+  "linksExternos": {
+    "wa.me": 11,
+    "maps.app.goo.gl": 11,
+    "www.instagram.com": 11,
+    "angulare.app": 10
+  },
+  "avisos": [
+    "24 requisições de escrita/WebSocket bloqueadas durante o rastreio (lista em bloqueadas). Se a tela ficou incompleta por isso, avalie --permitir-post (só dono/cliente)."
+  ]
+}

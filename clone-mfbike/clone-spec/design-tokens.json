@@ -1,0 +1,435 @@
+{
+  "geradoEm": "2026-11-19T23:26:53.480Z",
+  "modo": "referencia",
+  "capturasLidas": 14,
+  "estrutura": {
+    "espacamentos": [
+      {
+        "valor": "-50px",
+        "uso": 4,
+        "grade4": false
+      },
+      {
+        "valor": "-40px",
+        "uso": 4,
+        "grade4": true
+      },
+      {
+        "valor": "-25px",
+        "uso": 14,
+        "grade4": false
+      },
+      {
+        "valor": "-10px",
+        "uso": 2,
+        "grade4": false
+      },
+      {
+        "valor": "-3px",
+        "uso": 14,
+        "grade4": false
+      },
+      {
+        "valor": "-1px",
+        "uso": 16,
+        "grade4": false
+      },
+      {
+        "valor": "1px",
+        "uso": 42,
+        "grade4": false
+      },
+      {
+        "valor": "2px",
+        "uso": 40,
+        "grade4": false
+      },
+      {
+        "valor": "3px",
+        "uso": 17,
+        "grade4": false
+      },
+      {
+        "valor": "4px",
+        "uso": 263,
+        "grade4": true
+      },
+      {
+        "valor": "5px",
+        "uso": 4,
+        "grade4": false
+      },
+      {
+        "valor": "6px",
+        "uso": 50,
+        "grade4": false
+      },
+      {
+        "valor": "8px",
+        "uso": 1148,
+        "grade4": true
+      },
+      {
+        "valor": "9px",
+        "uso": 14,
+        "grade4": false
+      },
+      {
+        "valor": "10px",
+        "uso": 245,
+        "grade4": false
+      },
+      {
+        "valor": "11px",
+        "uso": 22,
+        "grade4": false
+      }
+    ],
+    "gaps": [
+      {
+        "valor": "1px",
+        "uso": 4
+      },
+      {
+        "valor": "2px",
+        "uso": 8
+      },
+      {
+        "valor": "3px",
+        "uso": 18
+      },
+      {
+        "valor": "4px",
+        "uso": 128
+      },
+      {
+        "valor": "5px",
+        "uso": 116
+      },
+      {
+        "valor": "6px",
+        "uso": 14
+      },
+      {
+        "valor": "8px",
+        "uso": 216
+      },
+      {
+        "valor": "9px",
+        "uso": 112
+      },
+      {
+        "valor": "10px",
+        "uso": 356
+      },
+      {
+        "valor": "12px",
+        "uso": 92
+      }
+    ],
+    "raios": [
+      {
+        "valor": "6px",
+        "uso": 147
+      },
+      {
+        "valor": "16px",
+        "uso": 134
+      },
+      {
+        "valor": "2px",
+        "uso": 66
+      },
+      {
+        "valor": "8px",
+        "uso": 48
+      },
+      {
+        "valor": "9999px",
+        "uso": 28
+      },
+      {
+        "valor": "20px",
+        "uso": 26
+      },
+      {
+        "valor": "4px",
+        "uso": 25
+      },
+      {
+        "valor": "12px",
+        "uso": 24
+      }
+    ],
+    "tamanhosDeTexto": [
+      {
+        "tamanho": "48px",
+        "peso": "700",
+        "alturaLinha": "48px",
+        "uso": 126
+      },
+      {
+        "tamanho": "40px",
+        "peso": "600",
+        "alturaLinha": "48px",
+        "uso": 232
+      },
+      {
+        "tamanho": "32px",
+        "peso": "600",
+        "alturaLinha": "38.4px",
+        "uso": 232
+      },
+      {
+        "tamanho": "30px",
+        "peso": "800",
+        "alturaLinha": "36px",
+        "uso": 170
+      },
+      {
+        "tamanho": "30px",
+        "peso": "700",
+        "alturaLinha": "36px",
+        "uso": 58
+      },
+      {
+        "tamanho": "30px",
+        "peso": "600",
+        "alturaLinha": "36px",
+        "uso": 56
+      },
+      {
+        "tamanho": "28px",
+        "peso": "700",
+        "alturaLinha": "33.6px",
+        "uso": 406
+      },
+      {
+        "tamanho": "20px",
+        "peso": "400",
+        "alturaLinha": "24px",
+        "uso": 812
+      },
+      {
+        "tamanho": "20px",
+        "peso": "400",
+        "alturaLinha": "30px",
+        "uso": 144
+      },
+      {
+        "tamanho": "20px",
+        "peso": "700",
+        "alturaLinha": "24px",
+        "uso": 84
+      },
+      {
+        "tamanho": "18px",
+        "peso": "700",
+        "alturaLinha": "27px",
+        "uso": 164
+      },
+      {
+        "tamanho": "18px",
+        "peso": "500",
+        "alturaLinha": "21.6px",
+        "uso": 184
+      },
+      {
+        "tamanho": "18px",
+        "peso": "600",
+        "alturaLinha": "21.6px",
+        "uso": 156
+      },
+      {
+        "tamanho": "18px",
+        "peso": "700",
+        "alturaLinha": "21.6px",
+        "uso": 44
+      }
+    ],
+    "larguras": [
+      {
+        "valor": "100%",
+        "uso": 57
+      },
+      {
+        "valor": "285px",
+        "uso": 40
+      },
+      {
+        "valor": "1248px",
+        "uso": 32
+      },
+      {
+        "valor": "1230px",
+        "uso": 18
+      },
+      {
+        "valor": "1440px",
+        "uso": 14
+      },
+      {
+        "valor": "1200px",
+        "uso": 14
+      }
+    ],
+    "alturasControles": [
+      {
+        "valor": "10px",
+        "uso": 38
+      },
+      {
+        "valor": "50px",
+        "uso": 28
+      },
+      {
+        "valor": "56px",
+        "uso": 9
+      },
+      {
+        "valor": "34px",
+        "uso": 9
+      },
+      {
+        "valor": "44px",
+        "uso": 8
+      },
+      {
+        "valor": "32px",
+        "uso": 3
+      }
+    ],
+    "breakpoints": [
+      {
+        "valor": "min-width: 1200px",
+        "uso": 324
+      },
+      {
+        "valor": "min-width: 576px",
+        "uso": 266
+      },
+      {
+        "valor": "min-width: 768px",
+        "uso": 196
+      },
+      {
+        "valor": "min-width: 992px",
+        "uso": 158
+      },
+      {
+        "valor": "min-width: 1400px",
+        "uso": 128
+      },
+      {
+        "valor": "max-width: 767px",
+        "uso": 98
+      },
+      {
+        "valor": "max-width: 479px",
+        "uso": 98
+      },
+      {
+        "valor": "max-width: 575.98px",
+        "uso": 84
+      },
+      {
+        "valor": "max-width: 767.98px",
+        "uso": 84
+      },
+      {
+        "valor": "max-width: 991.98px",
+        "uso": 84
+      },
+      {
+        "valor": "max-width: 1199.98px",
+        "uso": 84
+      },
+      {
+        "valor": "max-width: 1399.98px",
+        "uso": 84
+      }
+    ],
+    "sombras": [
+      {
+        "valor": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 10px 15px -3px, rgba(0, 0, 0, 0.1) 0px 4px 6px -4px",
+        "uso": 18
+      },
+      {
+        "valor": "rgba(0, 0, 0, 0.176) 0px 16px 48px 0px",
+        "uso": 18
+      },
+      {
+        "valor": "rgba(255, 165, 0, 0.4) 0px 0px 9px 0px",
+        "uso": 2
+      }
+    ],
+    "transicoes": [
+      {
+        "valor": "all, transform 0s, 0.5s ease, ease",
+        "uso": 56
+      },
+      {
+        "valor": "background-color, color 0.1s, 0.1s ease, ease",
+        "uso": 38
+      },
+      {
+        "valor": "background-color, border-color 0.2s, 0.2s ease, ease",
+        "uso": 28
+      },
+      {
+        "valor": "all 0.3s ease-in-out",
+        "uso": 28
+      },
+      {
+        "valor": "max-height, box-shadow, background-color 0.3s, 0.3s, 0.3s cubic-bezier(0.4, 0, 0.2, 1), cubic-bezier(0.4, 0, 0.2, 1), cubic-bezier(0.4, 0, 0.2, 1)",
+        "uso": 25
+      },
+      {
+        "valor": "transform, box-shadow 0.3s, 0.3s ease-out, ease-out",
+        "uso": 18
+      }
+    ],
+    "fixos": [
+      {
+        "tag": "div",
+        "posicao": "fixed",
+        "top": "0px",
+        "bottom": "820px",
+        "left": "0px",
+        "altura": 80,
+        "largura": 1440,
+        "z": "10",
+        "classe": "container-navbar div-block-2358",
+        "rota": "agenda",
+        "vp": "1440x900"
+      },
+      {
+        "tag": "div",
+        "posicao": "fixed",
+        "top": "0px",
+        "bottom": "0px",
+        "left": "-400px",
+        "altura": 900,
+        "largura": 400,
+        "z": "1050",
+        "classe": "pagekraft-auth-drawer-menu-drawer",
+        "rota": "agenda",
+        "vp": "1440x900"
+      },
+      {
+        "tag": "div",
+        "posicao": "fixed",
+        "top": "0px",
+        "bottom": "0px",
+        "left": "-390px",
+        "altura": 844,
+        "largura": 390,
+        "z": "1050",
+        "classe": "pagekraft-auth-drawer-menu-drawer",
+        "rota": "agenda",
+        "vp": "390x844"
+      }
+    ]
+  },
+  "aviso": "Modo referencia: cores, fontes e variáveis da marca original foram omitidas de propósito. Use o DESIGN.md do usuário (skill design-spec) ou o tema neutro do shadcn."
+}

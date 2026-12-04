@@ -1,0 +1,13 @@
+{
+  "base": "https://mfbike.com.br",
+  "modo": "referencia",
+  "rotas": [
+    { "slug": "inicio", "caminho": "/" },
+    { "slug": "planos", "caminho": "/planos.html", "caminhoClone": "/planos" },
+    { "slug": "agenda", "caminho": "/agenda.html", "caminhoClone": "/agenda" },
+    { "slug": "agenda__q-a8615f3a", "caminho": "/agenda?ag-tab=2" },
+    { "slug": "my-account", "caminho": "/my-account.html" },
+    { "slug": "trabalhe-conosco", "caminho": "/trabalhe-conosco.html", "caminhoClone": "/trabalhe-conosco" },
+    { "slug": "docs__termos-e-condicoes", "caminho": "/docs/termos-e-condicoes.html", "caminhoClone": "/docs/termos-e-condicoes" }
+  ]
+}

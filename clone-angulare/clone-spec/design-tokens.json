@@ -1,0 +1,538 @@
+{
+  "geradoEm": "2026-11-29T00:08:02.802Z",
+  "modo": "referencia",
+  "capturasLidas": 84,
+  "estrutura": {
+    "espacamentos": [
+      {
+        "valor": "-16px",
+        "uso": 30,
+        "grade4": true
+      },
+      {
+        "valor": "-10px",
+        "uso": 25,
+        "grade4": false
+      },
+      {
+        "valor": "-8px",
+        "uso": 93,
+        "grade4": true
+      },
+      {
+        "valor": "1px",
+        "uso": 60,
+        "grade4": false
+      },
+      {
+        "valor": "2px",
+        "uso": 685,
+        "grade4": false
+      },
+      {
+        "valor": "3px",
+        "uso": 664,
+        "grade4": false
+      },
+      {
+        "valor": "3.05px",
+        "uso": 84,
+        "grade4": false
+      },
+      {
+        "valor": "3.5625px",
+        "uso": 8,
+        "grade4": false
+      },
+      {
+        "valor": "3.99px",
+        "uso": 16,
+        "grade4": false
+      },
+      {
+        "valor": "4px",
+        "uso": 2953,
+        "grade4": true
+      },
+      {
+        "valor": "5px",
+        "uso": 500,
+        "grade4": false
+      },
+      {
+        "valor": "6px",
+        "uso": 767,
+        "grade4": false
+      },
+      {
+        "valor": "7px",
+        "uso": 622,
+        "grade4": false
+      },
+      {
+        "valor": "8px",
+        "uso": 4171,
+        "grade4": true
+      },
+      {
+        "valor": "9px",
+        "uso": 168,
+        "grade4": false
+      },
+      {
+        "valor": "10px",
+        "uso": 664,
+        "grade4": false
+      }
+    ],
+    "gaps": [
+      {
+        "valor": "1px",
+        "uso": 536
+      },
+      {
+        "valor": "2px",
+        "uso": 784
+      },
+      {
+        "valor": "3px",
+        "uso": 4
+      },
+      {
+        "valor": "4px",
+        "uso": 1404
+      },
+      {
+        "valor": "5px",
+        "uso": 442
+      },
+      {
+        "valor": "6px",
+        "uso": 804
+      },
+      {
+        "valor": "8px",
+        "uso": 1109
+      },
+      {
+        "valor": "10px",
+        "uso": 610
+      },
+      {
+        "valor": "12px",
+        "uso": 946
+      },
+      {
+        "valor": "14px",
+        "uso": 28
+      }
+    ],
+    "raios": [
+      {
+        "valor": "4px",
+        "uso": 2295
+      },
+      {
+        "valor": "50%",
+        "uso": 1026
+      },
+      {
+        "valor": "12px",
+        "uso": 756
+      },
+      {
+        "valor": "6px",
+        "uso": 751
+      },
+      {
+        "valor": "8px",
+        "uso": 344
+      },
+      {
+        "valor": "9px",
+        "uso": 328
+      },
+      {
+        "valor": "14px",
+        "uso": 133
+      },
+      {
+        "valor": "10px",
+        "uso": 122
+      }
+    ],
+    "tamanhosDeTexto": [
+      {
+        "tamanho": "24.01px",
+        "peso": "400",
+        "alturaLinha": "24.01px",
+        "uso": 1614
+      },
+      {
+        "tamanho": "24px",
+        "peso": "400",
+        "alturaLinha": "24px",
+        "uso": 2975
+      },
+      {
+        "tamanho": "22px",
+        "peso": "400",
+        "alturaLinha": "22px",
+        "uso": 1222
+      },
+      {
+        "tamanho": "20px",
+        "peso": "400",
+        "alturaLinha": "20px",
+        "uso": 1082
+      },
+      {
+        "tamanho": "18px",
+        "peso": "400",
+        "alturaLinha": "18px",
+        "uso": 5270
+      },
+      {
+        "tamanho": "18px",
+        "peso": "600",
+        "alturaLinha": "27px",
+        "uso": 1394
+      },
+      {
+        "tamanho": "17.15px",
+        "peso": "400",
+        "alturaLinha": "17.15px",
+        "uso": 687
+      },
+      {
+        "tamanho": "16px",
+        "peso": "400",
+        "alturaLinha": "16px",
+        "uso": 3885
+      },
+      {
+        "tamanho": "16px",
+        "peso": "400",
+        "alturaLinha": "24px",
+        "uso": 2654
+      },
+      {
+        "tamanho": "16px",
+        "peso": "500",
+        "alturaLinha": "24px",
+        "uso": 810
+      },
+      {
+        "tamanho": "15px",
+        "peso": "400",
+        "alturaLinha": "24px",
+        "uso": 15580
+      },
+      {
+        "tamanho": "15px",
+        "peso": "600",
+        "alturaLinha": "19.5px",
+        "uso": 4102
+      },
+      {
+        "tamanho": "14.5px",
+        "peso": "400",
+        "alturaLinha": "24.94px",
+        "uso": 2632
+      },
+      {
+        "tamanho": "14px",
+        "peso": "400",
+        "alturaLinha": "21px",
+        "uso": 4051
+      }
+    ],
+    "larguras": [
+      {
+        "valor": "100%",
+        "uso": 505
+      },
+      {
+        "valor": "390px",
+        "uso": 83
+      },
+      {
+        "valor": "202.8px",
+        "uso": 41
+      },
+      {
+        "valor": "520px",
+        "uso": 41
+      },
+      {
+        "valor": "370.5px",
+        "uso": 40
+      },
+      {
+        "valor": "640px",
+        "uso": 22
+      }
+    ],
+    "alturasControles": [
+      {
+        "valor": "19px",
+        "uso": 627
+      },
+      {
+        "valor": "36px",
+        "uso": 260
+      },
+      {
+        "valor": "34px",
+        "uso": 254
+      },
+      {
+        "valor": "24px",
+        "uso": 159
+      },
+      {
+        "valor": "40px",
+        "uso": 138
+      },
+      {
+        "valor": "42px",
+        "uso": 83
+      }
+    ],
+    "breakpoints": [
+      {
+        "valor": "max-width: 599.98px",
+        "uso": 828
+      },
+      {
+        "valor": "min-width: 600px",
+        "uso": 670
+      },
+      {
+        "valor": "min-width: 1024px",
+        "uso": 512
+      },
+      {
+        "valor": "min-width: 1440px",
+        "uso": 338
+      },
+      {
+        "valor": "max-width: 599px",
+        "uso": 321
+      },
+      {
+        "valor": "min-width: 1920px",
+        "uso": 252
+      },
+      {
+        "valor": "min-width: 768px",
+        "uso": 172
+      },
+      {
+        "valor": "max-width: 1439.98px",
+        "uso": 168
+      },
+      {
+        "valor": "max-width: 1439px",
+        "uso": 168
+      },
+      {
+        "valor": "max-width: 520px",
+        "uso": 164
+      },
+      {
+        "valor": "max-width: 480px",
+        "uso": 126
+      },
+      {
+        "valor": "max-width: 640px",
+        "uso": 90
+      }
+    ],
+    "sombras": [
+      {
+        "valor": "rgba(0, 0, 0, 0.06) 0px 1px 3px 0px, rgba(0, 0, 0, 0.04) 0px 1px 2px 0px",
+        "uso": 82
+      },
+      {
+        "valor": "rgba(0, 0, 0, 0.06) 0px -1px 3px 0px, rgba(0, 0, 0, 0.04) 0px -1px 2px 0px",
+        "uso": 82
+      },
+      {
+        "valor": "rgba(0, 0, 0, 0.2) 0px 1px 5px 0px, rgba(0, 0, 0, 0.14) 0px 2px 2px 0px, rgba(0, 0, 0, 0.12) 0px 3px 1px -2px",
+        "uso": 80
+      },
+      {
+        "valor": "rgb(187, 187, 187) 0px 0px 0px 2px",
+        "uso": 48
+      },
+      {
+        "valor": "rgba(125, 105, 244, 0.3) 0px 4px 14px 0px",
+        "uso": 42
+      },
+      {
+        "valor": "rgb(130, 108, 250) 0px 0px 0px 1px inset",
+        "uso": 38
+      }
+    ],
+    "transicoes": [
+      {
+        "valor": "color, background-color 0.3s, 0.3s ease, ease",
+        "uso": 1624
+      },
+      {
+        "valor": "opacity 0.3s ease",
+        "uso": 1617
+      },
+      {
+        "valor": "background-color, box-shadow 0.16s, 0.16s ease, ease",
+        "uso": 328
+      },
+      {
+        "valor": "background 0.15s ease",
+        "uso": 278
+      },
+      {
+        "valor": "transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1)",
+        "uso": 278
+      },
+      {
+        "valor": "background-color 0.15s ease",
+        "uso": 238
+      }
+    ],
+    "fixos": [
+      {
+        "tag": "header",
+        "posicao": "fixed",
+        "top": "0px",
+        "bottom": "830px",
+        "left": "80px",
+        "altura": 70,
+        "largura": 1360,
+        "z": "2000",
+        "classe": "q-header q-layout__section--marginal fixed-top no-shadow header-subtle-shadow",
+        "rota": "agendar",
+        "vp": "1440x900"
+      },
+      {
+        "tag": "aside",
+        "posicao": "fixed",
+        "top": "0px",
+        "bottom": "0px",
+        "left": "0px",
+        "altura": 900,
+        "largura": 80,
+        "z": "1000",
+        "classe": "q-drawer q-drawer--left q-drawer--bordered q-drawer--mini fixed q-drawer--top-padding",
+        "rota": "agendar",
+        "vp": "1440x900"
+      },
+      {
+        "tag": "footer",
+        "posicao": "fixed",
+        "top": "860px",
+        "bottom": "0px",
+        "left": "80px",
+        "altura": 40,
+        "largura": 1360,
+        "z": "2000",
+        "classe": "q-footer q-layout__section--marginal fixed-bottom no-shadow footer-subtle-shadow",
+        "rota": "agendar",
+        "vp": "1440x900"
+      },
+      {
+        "tag": "div",
+        "posicao": "fixed",
+        "top": "826px",
+        "bottom": "0px",
+        "left": "0px",
+        "altura": 64,
+        "largura": 1440,
+        "z": "9500",
+        "classe": "q-notifications__list q-notifications__list--bottom fixed column no-wrap items-center",
+        "rota": "agendar",
+        "vp": "1440x900"
+      },
+      {
+        "tag": "div",
+        "posicao": "fixed",
+        "top": "0px",
+        "bottom": "0px",
+        "left": "0px",
+        "altura": 890,
+        "largura": 1440,
+        "z": "9500",
+        "classe": "q-notifications__list q-notifications__list--center fixed column no-wrap items-start justify-center",
+        "rota": "agendar",
+        "vp": "1440x900"
+      },
+      {
+        "tag": "body",
+        "posicao": "fixed",
+        "top": "0px",
+        "bottom": "-370.188px",
+        "left": "0px",
+        "altura": 1214,
+        "largura": 390,
+        "z": "auto",
+        "classe": "mobile touch platform-android body--light q-body--prevent-scroll",
+        "rota": "agendar",
+        "vp": "390x844"
+      },
+      {
+        "tag": "div",
+        "posicao": "fixed",
+        "top": "0px",
+        "bottom": "0px",
+        "left": "0px",
+        "altura": 844,
+        "largura": 15,
+        "z": "2001",
+        "classe": "q-drawer__opener fixed-left",
+        "rota": "agendar",
+        "vp": "390x844"
+      },
+      {
+        "tag": "aside",
+        "posicao": "fixed",
+        "top": "0px",
+        "bottom": "0px",
+        "left": "0px",
+        "altura": 844,
+        "largura": 200,
+        "z": "3000",
+        "classe": "q-drawer q-drawer--left q-drawer--bordered fixed q-drawer--on-top q-drawer--mobile q-drawer--top-padding",
+        "rota": "agendar",
+        "vp": "390x844"
+      },
+      {
+        "tag": "div",
+        "posicao": "fixed",
+        "top": "0px",
+        "bottom": "0px",
+        "left": "0px",
+        "altura": 834,
+        "largura": 390,
+        "z": "9500",
+        "classe": "q-notifications__list q-notifications__list--center fixed column no-wrap items-start justify-center",
+        "rota": "agendar",
+        "vp": "390x844"
+      },
+      {
+        "tag": "body",
+        "posicao": "fixed",
+        "top": "0px",
+        "bottom": "-2640.55px",
+        "left": "0px",
+        "altura": 3485,
+        "largura": 390,
+        "z": "auto",
+        "classe": "mobile touch platform-android body--light q-body--prevent-scroll",
+        "rota": "cadastros",
+        "vp": "390x844"
+      }
+    ]
+  },
+  "aviso": "Modo referencia: cores, fontes e variáveis da marca original foram omitidas de propósito. Use o DESIGN.md do usuário (skill design-spec) ou o tema neutro do shadcn."
+}

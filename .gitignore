@@ -1,0 +1,19 @@
+# Capturas do site original (prints e DOM, podem ter dados de terceiros): nunca versionar
+**/clone-spec/captura*/
+**/clone-spec/diff*/
+**/clone-spec/pacotes/
+**/clone-spec/assets-originais/
+
+# Artefatos de trabalho das rodadas de correção
+**/clone-spec/falhas-*.json
+**/clone-spec/pendencias-*.json
+**/clone-spec/RESUMO-rodada*.md
+**/clone-spec/menu*.json
+**/clone-spec/inventario-*.json
+**/clone-spec/inventario-*.md
+
+node_modules/
+dist/
+.env
+.env.*
+*.log

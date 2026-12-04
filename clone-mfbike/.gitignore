@@ -1,0 +1,6 @@
+﻿clone-spec/captura*/
+clone-spec/diff*/
+clone-spec/pacotes/
+clone-spec/assets-originais/
+node_modules/
+dist/

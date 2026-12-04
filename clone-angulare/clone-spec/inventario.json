@@ -1,0 +1,420 @@
+{
+  "geradoEm": "2026-11-28T23:37:29.177Z",
+  "origem": "https://dash.angulare.app",
+  "inicio": "https://dash.angulare.app/?tab-active=dashboard-page",
+  "modo": "referencia",
+  "precisaLogin": false,
+  "limites": {
+    "maxPaginas": 60,
+    "profundidade": 3,
+    "intervaloMs": 800,
+    "maxExemplos": 2,
+    "robotsRespeitado": true
+  },
+  "deteccao": {
+    "framework": [
+      "vue"
+    ],
+    "css": [
+      "tailwind (124 classes utilitárias)"
+    ],
+    "ui": [],
+    "icones": [
+      "material icons"
+    ],
+    "outros": [
+      "vite (provável)"
+    ],
+    "idioma": "pt-BR",
+    "roteamento": "history",
+    "tailwind": {
+      "major": 3,
+      "sinal": "variáveis --tw-* sem @layer"
+    },
+    "dados": [
+      "dash.angulare.app",
+      "orion.angulare.app",
+      "pay.sistemas.angulare.app",
+      "static.angulare.app",
+      "kbgen.angulare.net",
+      "reports.orion.angulare.app"
+    ],
+    "sourceMapsPublicos": "não"
+  },
+  "sonda404": {
+    "status": 200,
+    "titulo": "Angulare reservas"
+  },
+  "robots": {
+    "presente": false,
+    "regras": 0,
+    "crawlDelay": null
+  },
+  "sitemap": {
+    "urls": 0
+  },
+  "rotas": [
+    {
+      "slug": "__q-6ef07462",
+      "caminho": "/?tab-active=dashboard-page",
+      "template": "/?tab-active",
+      "titulo": "Angulare reservas",
+      "h1": "Dashboard",
+      "status": 200,
+      "profundidade": 0,
+      "origem": "inicio",
+      "de": null,
+      "redirecionouPara": null,
+      "ms": 4844,
+      "grupoLayout": 1
+    },
+    {
+      "slug": "registers__benefits",
+      "caminho": "/registers/benefits",
+      "template": "/registers/benefits",
+      "titulo": "Angulare reservas",
+      "h1": "Benefícios e Cupons",
+      "status": 200,
+      "profundidade": 1,
+      "origem": "bundle (index-DOTRGrL-.js)",
+      "de": null,
+      "redirecionouPara": null,
+      "ms": 3945,
+      "grupoLayout": 2
+    },
+    {
+      "slug": "registers__workouts",
+      "caminho": "/registers/workouts",
+      "template": "/registers/workouts",
+      "titulo": "Angulare reservas",
+      "h1": null,
+      "status": 200,
+      "profundidade": 1,
+      "origem": "bundle (index-DOTRGrL-.js)",
+      "de": null,
+      "redirecionouPara": null,
+      "ms": 3545,
+      "grupoLayout": 3
+    },
+    {
+      "slug": "registers__workouts__plans",
+      "caminho": "/registers/workouts/plans",
+      "template": "/registers/workouts/plans",
+      "titulo": "Angulare reservas",
+      "h1": null,
+      "status": 200,
+      "profundidade": 1,
+      "origem": "bundle (index-DOTRGrL-.js)",
+      "de": null,
+      "redirecionouPara": null,
+      "ms": 3326,
+      "grupoLayout": 3
+    },
+    {
+      "slug": "registers__workouts__plans__create",
+      "caminho": "/registers/workouts/plans/create",
+      "template": "/registers/workouts/plans/create",
+      "titulo": "Angulare reservas",
+      "h1": null,
+      "status": 200,
+      "profundidade": 1,
+      "origem": "bundle (index-DOTRGrL-.js)",
+      "de": null,
+      "redirecionouPara": null,
+      "ms": 3345,
+      "grupoLayout": 3
+    },
+    {
+      "slug": "registers__workouts__exercises",
+      "caminho": "/registers/workouts/exercises",
+      "template": "/registers/workouts/exercises",
+      "titulo": "Angulare reservas",
+      "h1": null,
+      "status": 200,
+      "profundidade": 1,
+      "origem": "bundle (index-DOTRGrL-.js)",
+      "de": null,
+      "redirecionouPara": null,
+      "ms": 2889,
+      "grupoLayout": 3
+    },
+    {
+      "slug": "workouts",
+      "caminho": "/workouts",
+      "template": "/workouts",
+      "titulo": "Angulare reservas",
+      "h1": null,
+      "status": 200,
+      "profundidade": 1,
+      "origem": "bundle (index-DOTRGrL-.js)",
+      "de": null,
+      "redirecionouPara": null,
+      "ms": 3007,
+      "grupoLayout": 3
+    },
+    {
+      "slug": "workout-plans",
+      "caminho": "/workout-plans",
+      "template": "/workout-plans",
+      "titulo": "Angulare reservas",
+      "h1": null,
+      "status": 200,
+      "profundidade": 1,
+      "origem": "bundle (index-DOTRGrL-.js)",
+      "de": null,
+      "redirecionouPara": null,
+      "ms": 3077,
+      "grupoLayout": 3
+    },
+    {
+      "slug": "workout-plans__create",
+      "caminho": "/workout-plans/create",
+      "template": "/workout-plans/create",
+      "titulo": "Angulare reservas",
+      "h1": null,
+      "status": 200,
+      "profundidade": 1,
+      "origem": "bundle (index-DOTRGrL-.js)",
+      "de": null,
+      "redirecionouPara": null,
+      "ms": 2994,
+      "grupoLayout": 3
+    },
+    {
+      "slug": "marketing",
+      "caminho": "/marketing",
+      "template": "/marketing",
+      "titulo": "Angulare reservas",
+      "h1": null,
+      "status": 200,
+      "profundidade": 1,
+      "origem": "bundle (index-DOTRGrL-.js)",
+      "de": null,
+      "redirecionouPara": null,
+      "ms": 3378,
+      "grupoLayout": 3
+    },
+    {
+      "slug": "login",
+      "caminho": "/login",
+      "template": "/login",
+      "titulo": "Angulare reservas",
+      "h1": null,
+      "status": 200,
+      "profundidade": 1,
+      "origem": "bundle (index-DOTRGrL-.js)",
+      "de": null,
+      "redirecionouPara": null,
+      "ms": 3641,
+      "grupoLayout": 3
+    },
+    {
+      "slug": "whatsapp-web",
+      "caminho": "/whatsapp-web",
+      "template": "/whatsapp-web",
+      "titulo": "Conversas",
+      "h1": null,
+      "status": 200,
+      "profundidade": 1,
+      "origem": "bundle (index-DOTRGrL-.js)",
+      "de": null,
+      "redirecionouPara": null,
+      "ms": 1421,
+      "grupoLayout": 4
+    },
+    {
+      "slug": "registers__workouts__plans__edit",
+      "caminho": "/registers/workouts/plans/edit",
+      "template": "/registers/workouts/plans/edit",
+      "titulo": "Angulare reservas",
+      "h1": null,
+      "status": 200,
+      "profundidade": 1,
+      "origem": "bundle (index-DOTRGrL-.js)",
+      "de": null,
+      "redirecionouPara": null,
+      "ms": 3316,
+      "grupoLayout": 3
+    },
+    {
+      "slug": "registers__workouts__equipment",
+      "caminho": "/registers/workouts/equipment",
+      "template": "/registers/workouts/equipment",
+      "titulo": "Angulare reservas",
+      "h1": null,
+      "status": 200,
+      "profundidade": 1,
+      "origem": "bundle (index-DOTRGrL-.js)",
+      "de": null,
+      "redirecionouPara": null,
+      "ms": 3611,
+      "grupoLayout": 3
+    }
+  ],
+  "gruposDeLayout": [
+    {
+      "representante": "/?tab-active=dashboard-page",
+      "membros": [
+        "/?tab-active=dashboard-page"
+      ],
+      "grupo": 1
+    },
+    {
+      "representante": "/registers/benefits",
+      "membros": [
+        "/registers/benefits"
+      ],
+      "grupo": 2
+    },
+    {
+      "representante": "/registers/workouts",
+      "membros": [
+        "/registers/workouts",
+        "/registers/workouts/plans",
+        "/registers/workouts/plans/create",
+        "/registers/workouts/exercises",
+        "/workouts",
+        "/workout-plans",
+        "/workout-plans/create",
+        "/marketing",
+        "/login",
+        "/registers/workouts/plans/edit",
+        "/registers/workouts/equipment"
+      ],
+      "grupo": 3
+    },
+    {
+      "representante": "/whatsapp-web",
+      "membros": [
+        "/whatsapp-web"
+      ],
+      "grupo": 4
+    }
+  ],
+  "gruposProvaveis": [],
+  "naoVisitadasPorMotivo": {
+    "nao-encontrada": 2
+  },
+  "bloqueadas": [
+    "POST https://dash.angulare.app/cdn-cgi/rum",
+    "POST https://matomo.angulare.net/matomo.php",
+    "POST https://dash.angulare.app/cdn-cgi/rum",
+    "POST https://matomo.angulare.net/matomo.php",
+    "POST https://matomo.angulare.net/matomo.php",
+    "POST https://matomo.angulare.net/matomo.php",
+    "POST https://orion.angulare.app/api/v1/jwt/token-refresh/",
+    "POST https://matomo.angulare.net/matomo.php",
+    "POST https://matomo.angulare.net/matomo.php",
+    "POST https://kbgen.angulare.net/api/widget/page-guide/",
+    "POST https://dash.angulare.app/cdn-cgi/rum",
+    "POST https://matomo.angulare.net/matomo.php",
+    "POST https://orion.angulare.app/api/v1/jwt/token-refresh/",
+    "POST https://kbgen.angulare.net/api/widget/page-guide/",
+    "POST https://dash.angulare.app/cdn-cgi/rum",
+    "POST https://matomo.angulare.net/matomo.php",
+    "POST https://orion.angulare.app/api/v1/jwt/token-refresh/",
+    "POST https://matomo.angulare.net/matomo.php",
+    "POST https://matomo.angulare.net/matomo.php",
+    "POST https://matomo.angulare.net/matomo.php",
+    "POST https://matomo.angulare.net/matomo.php",
+    "POST https://dash.angulare.app/cdn-cgi/rum",
+    "POST https://matomo.angulare.net/matomo.php",
+    "POST https://orion.angulare.app/api/v1/jwt/token-refresh/",
+    "POST https://matomo.angulare.net/matomo.php",
+    "POST https://matomo.angulare.net/matomo.php",
+    "POST https://matomo.angulare.net/matomo.php",
+    "POST https://matomo.angulare.net/matomo.php",
+    "POST https://dash.angulare.app/cdn-cgi/rum",
+    "POST https://matomo.angulare.net/matomo.php",
+    "POST https://orion.angulare.app/api/v1/jwt/token-refresh/",
+    "POST https://matomo.angulare.net/matomo.php",
+    "POST https://matomo.angulare.net/matomo.php",
+    "POST https://matomo.angulare.net/matomo.php",
+    "POST https://matomo.angulare.net/matomo.php",
+    "POST https://dash.angulare.app/cdn-cgi/rum",
+    "POST https://matomo.angulare.net/matomo.php",
+    "POST https://orion.angulare.app/api/v1/jwt/token-refresh/",
+    "POST https://matomo.angulare.net/matomo.php",
+    "POST https://matomo.angulare.net/matomo.php",
+    "POST https://matomo.angulare.net/matomo.php",
+    "POST https://matomo.angulare.net/matomo.php",
+    "POST https://dash.angulare.app/cdn-cgi/rum",
+    "POST https://matomo.angulare.net/matomo.php",
+    "POST https://orion.angulare.app/api/v1/jwt/token-refresh/",
+    "POST https://matomo.angulare.net/matomo.php",
+    "POST https://matomo.angulare.net/matomo.php",
+    "POST https://matomo.angulare.net/matomo.php",
+    "POST https://matomo.angulare.net/matomo.php",
+    "POST https://dash.angulare.app/cdn-cgi/rum",
+    "POST https://matomo.angulare.net/matomo.php",
+    "POST https://orion.angulare.app/api/v1/jwt/token-refresh/",
+    "POST https://matomo.angulare.net/matomo.php",
+    "POST https://matomo.angulare.net/matomo.php",
+    "POST https://matomo.angulare.net/matomo.php",
+    "POST https://matomo.angulare.net/matomo.php",
+    "POST https://dash.angulare.app/cdn-cgi/rum",
+    "POST https://matomo.angulare.net/matomo.php",
+    "POST https://orion.angulare.app/api/v1/jwt/token-refresh/",
+    "POST https://matomo.angulare.net/matomo.php",
+    "POST https://matomo.angulare.net/matomo.php",
+    "POST https://matomo.angulare.net/matomo.php",
+    "POST https://matomo.angulare.net/matomo.php",
+    "POST https://dash.angulare.app/cdn-cgi/rum",
+    "POST https://matomo.angulare.net/matomo.php",
+    "POST https://orion.angulare.app/api/v1/jwt/token-refresh/",
+    "POST https://matomo.angulare.net/matomo.php",
+    "POST https://matomo.angulare.net/matomo.php",
+    "POST https://dash.angulare.app/cdn-cgi/rum",
+    "POST https://matomo.angulare.net/matomo.php",
+    "POST https://orion.angulare.app/api/v1/jwt/token-refresh/",
+    "POST https://matomo.angulare.net/matomo.php",
+    "POST https://matomo.angulare.net/matomo.php",
+    "POST https://dash.angulare.app/cdn-cgi/rum",
+    "POST https://matomo.angulare.net/matomo.php",
+    "POST https://dash.angulare.app/cdn-cgi/rum",
+    "POST https://matomo.angulare.net/matomo.php",
+    "POST https://dash.angulare.app/cdn-cgi/rum",
+    "POST https://matomo.angulare.net/matomo.php",
+    "POST https://dash.angulare.app/cdn-cgi/rum",
+    "POST https://matomo.angulare.net/matomo.php",
+    "POST https://orion.angulare.app/api/v1/jwt/token-refresh/",
+    "POST https://matomo.angulare.net/matomo.php",
+    "POST https://matomo.angulare.net/matomo.php",
+    "POST https://matomo.angulare.net/matomo.php",
+    "POST https://matomo.angulare.net/matomo.php",
+    "POST https://dash.angulare.app/cdn-cgi/rum",
+    "POST https://matomo.angulare.net/matomo.php",
+    "POST https://orion.angulare.app/api/v1/jwt/token-refresh/",
+    "POST https://matomo.angulare.net/matomo.php",
+    "POST https://matomo.angulare.net/matomo.php",
+    "POST https://matomo.angulare.net/matomo.php",
+    "POST https://matomo.angulare.net/matomo.php"
+  ],
+  "antibot": null,
+  "naoVisitadas": [
+    {
+      "caminho": "/registers/workouts/plans/edit/:id",
+      "motivo": "precisa-de-parametro",
+      "de": "bundle index-DOTRGrL-.js"
+    },
+    {
+      "caminho": "/workout-plans/edit/:id",
+      "motivo": "precisa-de-parametro",
+      "de": "bundle index-DOTRGrL-.js"
+    },
+    {
+      "caminho": "/sessions",
+      "motivo": "nao-encontrada",
+      "de": null
+    },
+    {
+      "caminho": "/packages",
+      "motivo": "nao-encontrada",
+      "de": null
+    }
+  ],
+  "linksExternos": {},
+  "avisos": [
+    "93 requisições de escrita/WebSocket bloqueadas durante o rastreio (lista em bloqueadas). Se a tela ficou incompleta por isso, avalie --permitir-post (só dono/cliente)."
+  ]
+}

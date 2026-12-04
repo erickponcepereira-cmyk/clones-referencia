@@ -1,0 +1,174 @@
+{
+  "base": "https://dash.angulare.app",
+  "modo": "referencia",
+  "rotas": [
+    {
+      "slug": "dashboard",
+      "caminho": "/?tab-active=dashboard-page"
+    },
+    {
+      "slug": "registers__benefits",
+      "caminho": "/registers/benefits"
+    },
+    {
+      "slug": "registers__workouts",
+      "caminho": "/registers/workouts"
+    },
+    {
+      "slug": "registers__workouts__plans",
+      "caminho": "/registers/workouts/plans"
+    },
+    {
+      "slug": "registers__workouts__plans__create",
+      "caminho": "/registers/workouts/plans/create"
+    },
+    {
+      "slug": "registers__workouts__plans__edit",
+      "caminho": "/registers/workouts/plans/edit"
+    },
+    {
+      "slug": "registers__workouts__exercises",
+      "caminho": "/registers/workouts/exercises"
+    },
+    {
+      "slug": "registers__workouts__equipment",
+      "caminho": "/registers/workouts/equipment"
+    },
+    {
+      "slug": "workouts",
+      "caminho": "/workouts"
+    },
+    {
+      "slug": "workout-plans",
+      "caminho": "/workout-plans"
+    },
+    {
+      "slug": "workout-plans__create",
+      "caminho": "/workout-plans/create"
+    },
+    {
+      "slug": "marketing",
+      "caminho": "/marketing"
+    },
+    {
+      "slug": "whatsapp-web",
+      "caminho": "/whatsapp-web"
+    },
+    {
+      "slug": "agendar",
+      "caminho": "/?tab-active=session"
+    },
+    {
+      "slug": "vender",
+      "caminho": "/?tab-active=pdv"
+    },
+    {
+      "slug": "clientes",
+      "caminho": "/?tab-active=clients-hub"
+    },
+    {
+      "slug": "vendas",
+      "caminho": "/?tab-active=sales-hub"
+    },
+    {
+      "slug": "financeiro",
+      "caminho": "/?tab-active=financial-hub"
+    },
+    {
+      "slug": "cadastros",
+      "caminho": "/?tab-active=registers-hub"
+    },
+    {
+      "slug": "relatorios",
+      "caminho": "/?tab-active=reports"
+    },
+    {
+      "slug": "treinamentos",
+      "caminho": "/?tab-active=video-page"
+    },
+    {
+      "slug": "integracoes",
+      "caminho": "/?tab-active=integrations-hub"
+    },
+    {
+      "slug": "crm-page",
+      "caminho": "/?tab-active=crm-page"
+    },
+    {
+      "slug": "users-add",
+      "caminho": "/?tab-active=users-add"
+    },
+    {
+      "slug": "users-prospecto",
+      "caminho": "/?tab-active=users-prospecto"
+    },
+    {
+      "slug": "report-prospects",
+      "caminho": "/?tab-active=report-prospects&subtab=Prospectos"
+    },
+    {
+      "slug": "financial-instructor-payments",
+      "caminho": "/?tab-active=financial-instructor-payments"
+    },
+    {
+      "slug": "relatorio-debit",
+      "caminho": "/?tab-active=reports-hub-sessions-debit&subtab=reportsHubPage.cards.unpaidBookings.title"
+    },
+    {
+      "slug": "registers-instructors",
+      "caminho": "/?tab-active=registers-instructors"
+    },
+    {
+      "slug": "registers-recurrences-page",
+      "caminho": "/?tab-active=registers-recurrences-page"
+    },
+    {
+      "slug": "registers-autobooks",
+      "caminho": "/?tab-active=registers-autobooks"
+    },
+    {
+      "slug": "registers-permissions",
+      "caminho": "/?tab-active=registers-permissions"
+    },
+    {
+      "slug": "operations-auditibility",
+      "caminho": "/?tab-active=operations-auditibility"
+    },
+    {
+      "slug": "operations-all-subscriptions",
+      "caminho": "/?tab-active=operations-all-subscriptions"
+    },
+    {
+      "slug": "relatorio-retention",
+      "caminho": "/?tab-active=reports-hub-sessions-retention&subtab=reportsHubPage.cards.retention.title"
+    },
+    {
+      "slug": "relatorio-returning",
+      "caminho": "/?tab-active=reports-hub-sessions-returning&subtab=reportsHubPage.cards.returning.title"
+    },
+    {
+      "slug": "relatorio-general",
+      "caminho": "/?tab-active=reports-hub-sessions-general&subtab=reportsHubPage.cards.generalOccupancy.title"
+    },
+    {
+      "slug": "relatorio-evolutive",
+      "caminho": "/?tab-active=reports-hub-sessions-evolutive&subtab=reportsHubPage.cards.evolutiveOccupancy.title"
+    },
+    {
+      "slug": "relatorio-details",
+      "caminho": "/?tab-active=reports-hub-sessions-details&subtab=reportsHubPage.cards.sessionDetails.title"
+    },
+    {
+      "slug": "relatorio-bookings",
+      "caminho": "/?tab-active=reports-hub-sessions-bookings&subtab=reportsHubPage.cards.bookings.title"
+    },
+    {
+      "slug": "relatorio-rankings",
+      "caminho": "/?tab-active=reports-hub-sessions-rankings&subtab=reportsHubPage.cards.rankings.title"
+    },
+    {
+      "slug": "relatorio-heatmap",
+      "caminho": "/?tab-active=reports-hub-sessions-heatmap&subtab=reportsHubPage.cards.heatmap.title"
+    }
+  ]
+}
